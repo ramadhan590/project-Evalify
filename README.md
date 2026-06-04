@@ -1,7 +1,11 @@
 # 📊 Dashboard Karir: Analisis Data Karir & Pasar Kerja
 > **Capstone Project · Coding Camp 2026**
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://project-evalify-cv3xhzpwkah6dan39hsju9.streamlit.app/)
+
 Aplikasi Dashboard Interaktif berbasis **Streamlit** untuk menyajikan hasil analisis data lowongan pekerjaan, kebutuhan industri, kompetensi/skill yang dibutuhkan, serta tren peluang karir dan kondisi riil pasar kerja di Indonesia.
+
+Link Aplikasi Live: **[project-evalify-cv3xhzpwkah6dan39hsju9.streamlit.app](https://project-evalify-cv3xhzpwkah6dan39hsju9.streamlit.app/)**
 
 ---
 
